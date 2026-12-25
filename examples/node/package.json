@@ -8,7 +8,7 @@
   },
   "devDependencies": {
     "@opencvjs/node": "*",
-    "canvas": "^3.2.3",
+    "canvas": "^3.2.5",
     "jsdom": "^29.1.1"
   }
 }
